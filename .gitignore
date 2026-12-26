@@ -1,6 +1,7 @@
 
 # Compiled Java files
 *.class
+out/
 
 # Build output
 out/
