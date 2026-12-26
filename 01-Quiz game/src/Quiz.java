@@ -163,29 +163,28 @@ void createQuestions(){
             System.out.println(" sorry "+name+"! you only scored "+ correctAnswer + "/10");
             System.out.println(" wrong answers : "+wrongAnswer);
             System.out.println(" your grade : "+'F');
-            System.out.println(" your percentage : "+percentage);
+            System.out.println(" your percentage : "+percentage+"%");
             System.out.println(" Better Luck next time ! ");
             return;
             }
             if(correctAnswer==10){
             System.out.println(" EXCEPTIONAL "+name.toUpperCase()+"! you scored "+ correctAnswer + "/10");
             System.out.println(" wrong answers : "+wrongAnswer);
-            System.out.println(" your grade : "+gradeSystem(percentage));
+            System.out.println(" your grade : "+gradeSystem(percentage)+"%");
             System.out.println(" your percentage : "+percentage);
             return;
             }
             System.out.println(" Congrats "+name+"! you scored "+ correctAnswer + "/10");
             System.out.println(" wrong answers : "+wrongAnswer);
-            System.out.println(" your grade : "+gradeSystem(percentage));
+            System.out.println(" your grade : "+gradeSystem(percentage)+"%");
             System.out.println(" your percentage : "+percentage);
 
         }
-    
 void startQuiz(String name) {
     int correctAnswer = 0;
     int wrongAnswer = 0;
 
-    for (int i = 0; i < 10; i++) {
+    for (int i = 0; i < questions.length; i++) {
 
         displayQuestion(i);
 
@@ -195,7 +194,7 @@ void startQuiz(String name) {
         while (true) {
             System.out.print("Choose the option: ");
 
-            input = sc.next().trim().toUpperCase();
+            input = sc.nextLine().trim().toUpperCase();
 
             if (input.length() == 1 && validateAnswer(input.charAt(0))) {
                 answer = input.charAt(0);
