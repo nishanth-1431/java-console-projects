@@ -141,6 +141,7 @@ void createQuestions(){
     }
 
     void displayQuestion(int currentQuestion){
+        System.out.println("==============================\n");
         System.out.println((currentQuestion + 1) +". "+ questions[currentQuestion].getQuestion());
         for(int i = 1 ; i <=4 ; i++){
         System.out.println( questions[currentQuestion].getOption(i));
@@ -160,6 +161,7 @@ void createQuestions(){
             int percentage = (int)(correctAnswer * 100 ) / 10;
 
             if(gradeSystem(percentage)=='F'){
+            System.out.println("==============================");
             System.out.println(" sorry "+name+"! you only scored "+ correctAnswer + "/10");
             System.out.println(" wrong answers : "+wrongAnswer);
             System.out.println(" your grade : "+'F');
@@ -168,25 +170,27 @@ void createQuestions(){
             return;
             }
             if(correctAnswer==10){
+            System.out.println("==============================");
             System.out.println(" EXCEPTIONAL "+name.toUpperCase()+"! you scored "+ correctAnswer + "/10");
             System.out.println(" wrong answers : "+wrongAnswer);
-            System.out.println(" your grade : "+gradeSystem(percentage)+"%");
-            System.out.println(" your percentage : "+percentage);
+            System.out.println(" your grade : "+gradeSystem(percentage));
+            System.out.println(" your percentage : "+percentage+"%");
             return;
             }
+            System.out.println("==============================");
             System.out.println(" Congrats "+name+"! you scored "+ correctAnswer + "/10");
             System.out.println(" wrong answers : "+wrongAnswer);
-            System.out.println(" your grade : "+gradeSystem(percentage)+"%");
-            System.out.println(" your percentage : "+percentage);
+            System.out.println(" your grade : "+gradeSystem(percentage));
+            System.out.println(" your percentage : "+percentage+"%");
 
         }
-void startQuiz(String name) {
-    int correctAnswer = 0;
-    int wrongAnswer = 0;
-
-    for (int i = 0; i < questions.length; i++) {
-
-        displayQuestion(i);
+        int correctAnswer = 0;
+        int wrongAnswer = 0;
+        void startQuiz(String name) {
+            
+            for (int i = 0; i < questions.length; i++) {
+                
+                displayQuestion(i);
 
         String input;
         char answer;
@@ -220,6 +224,10 @@ void startQuiz(String name) {
     }
 
     displayResults( name , correctAnswer, wrongAnswer);
+
 }
+void displayPreviousResults(String name){
+            displayResults( name , correctAnswer, wrongAnswer);
+        }
 }
 
