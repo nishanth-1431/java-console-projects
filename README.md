@@ -5,7 +5,7 @@ A collection of Java console applications I'm building to get better at backend 
 ## Projects
 | # | Project | Main topics | Status |
 |---|---|---|---|
-| 01 | Quiz game | loops, arrays, strings, validation | Not started |
+| 01 | Quiz game | loops, arrays, strings, validation | Completed|
 | 02 | Banking system | OOP, composition, interfaces | Not started |
 | 03 | ATM simulator | exception handling | Not started |
 | 04 | Library management | collections, generics | Not started |
