@@ -31,7 +31,7 @@ flowchart LR
 | # | Project | Main topics | Status |
 |:---:|---|---|:---:|
 | 01 | [Quiz Game](01-quiz-game/) | loops, arrays, strings, validation | ✅ Completed |
-| 02 | Banking System | OOP, composition, interfaces | ⏳ Planned |
+| 02 | Banking System | OOP, composition, interfaces, polymorphism | 🚧 In Progress |
 | 03 | ATM Simulator | exception handling | ⏳ Planned |
 | 04 | Library Management | collections, generics | ⏳ Planned |
 | 05 | Expense Tracker | file I/O, java.time | ⏳ Planned |
