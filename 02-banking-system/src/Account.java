@@ -41,7 +41,7 @@ public class Account {
         return false;
     }
     public boolean withDraw(long amount){
-        if(amount>balance && amount<=0){
+        if(amount<=0){
             return false;
         }
         balance -= amount;
